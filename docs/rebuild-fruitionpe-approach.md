@@ -108,8 +108,8 @@ Based on fruitionpe.com’s structure, these are the collections and data shapes
 
 ---
 
-## One-line summary for the interview
+## Summary
 
-“I’d extract content from WordPress via the REST API or an XML export into Markdown and JSON, download media into the repo, then build in Eleventy with **collections for team, investments, values, and approach**. I’d match the design using Tailwind with custom tokens and reusable Nunjucks components for header, hero, value cards, and investment grid. I’d estimate **about four days** end-to-end including extraction, build, and a first round of QA.”
+I’d extract content from WordPress via the REST API or an XML export into Markdown and JSON, download media into the repo, then build in Eleventy with **collections for team, investments, values, and approach**. I’d match the design using Tailwind with custom tokens and reusable Nunjucks components for header, hero, value cards, and investment grid. I’d estimate **about four days** end-to-end including extraction, build, and a first round of QA.
 
-I’d then go deeper on any one of: extraction script, collection schema, or design tokens/components if they ask for more detail.
+I’d then go deeper on any one of: extraction script, collection schema, or design tokens/components if you need more detail.
