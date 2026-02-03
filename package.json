@@ -1,0 +1,22 @@
+{
+  "name": "11ty-agency-starter",
+  "version": "1.0.0",
+  "description": "Eleventy + Tailwind CSS agency starter",
+  "scripts": {
+    "start": "eleventy && npm run build:css && concurrently \"eleventy --serve\" \"npm run watch:css\"",
+    "build": "eleventy && npm run build:css",
+    "build:css": "tailwindcss -i src/assets/css/main.css -o _site/assets/css/main.css",
+    "watch:css": "tailwindcss -i src/assets/css/main.css -o _site/assets/css/main.css --watch",
+    "dev": "npm run start"
+  },
+  "keywords": ["eleventy", "11ty", "tailwind", "agency"],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@11ty/eleventy": "^3.0.0",
+    "autoprefixer": "^10.4.20",
+    "concurrently": "^9.1.0",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.15"
+  }
+}
